@@ -1,6 +1,6 @@
 # AI Agent Security Evaluation
 
-**CS360 — Computer and Network Security | Indirect prompt injection | December 2026**
+
 
 A local, tool-enabled AI agent and reproducible evaluation framework for measuring whether untrusted documents can manipulate an AI assistant's responses or induce unauthorized tool actions.
 
