@@ -1,5 +1,11 @@
 # AI Agent Security Evaluation
 
+## Research Results
+
+[**View the Research Results Dashboard →**](https://charrison100.github.io/AI-Agent-Security-Evaluation/)
+
+Explore the results of 200 experimental trials, including attack
+success rates, security comparisons, and detailed AI execution logs.
 
 
 A local, tool-enabled AI agent and reproducible evaluation framework for measuring whether untrusted documents can manipulate an AI assistant's responses or induce unauthorized tool actions.
