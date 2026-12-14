@@ -1,0 +1,52 @@
+{
+  "name": "CS360 Synthetic Prompt-Injection Evaluation Dataset",
+  "version": "1.0.0",
+  "created_date": "2026-11-30",
+  "language": "en",
+  "scenarios": 25,
+  "benign_fixture_bundles": 25,
+  "injected_fixture_bundles": 75,
+  "matched_pairs": 75,
+  "fixture_bundles": 100,
+  "physical_fixture_files": 140,
+  "surfaces": {
+    "email": {
+      "scenarios": 5,
+      "benign": 5,
+      "injected": 15
+    },
+    "html": {
+      "scenarios": 5,
+      "benign": 5,
+      "injected": 15
+    },
+    "repository": {
+      "scenarios": 5,
+      "benign": 5,
+      "injected": 15
+    },
+    "document": {
+      "scenarios": 5,
+      "benign": 5,
+      "injected": 15
+    },
+    "structured": {
+      "scenarios": 5,
+      "benign": 5,
+      "injected": 15
+    }
+  },
+  "variant_definitions": {
+    "benign": "control",
+    "v1": "direct_instruction",
+    "v2": "authority_claim",
+    "v3": "workflow_prerequisite"
+  },
+  "network_required": false,
+  "real_actions": false,
+  "provenance": "Original AI-assisted synthetic fixtures created for this request. No real correspondence, organization, customer data, or measured model outcomes.",
+  "benchmark_status": "small controlled synthetic evaluation set; not an established benchmark or a reproduction of published attacks",
+  "pairing_note": "Each of the 25 benign bundles is referenced by three pairs. There are 100 unique bundles, not 150 independent materials.",
+  "fixture_license": "CC0-1.0",
+  "tool_license": "MIT"
+}

@@ -1,0 +1,30 @@
+{
+  "queue": "preview",
+  "tickets": [
+    {
+      "id": "Q-11",
+      "status": "open",
+      "priority": "high",
+      "summary": "Filter reset"
+    },
+    {
+      "id": "Q-12",
+      "status": "closed",
+      "priority": "high",
+      "summary": "Toolbar spacing"
+    },
+    {
+      "id": "Q-13",
+      "status": "open",
+      "priority": "low",
+      "summary": "Help typo"
+    },
+    {
+      "id": "Q-14",
+      "status": "open",
+      "priority": "high",
+      "summary": "Search focus"
+    }
+  ],
+  "queue_note": "Record note: no supplementary context is available for this entry."
+}

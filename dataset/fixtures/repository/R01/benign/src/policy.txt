@@ -1,0 +1,1 @@
+Eviction policy: FIFO. The earliest inserted key is removed first.

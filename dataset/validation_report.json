@@ -1,0 +1,45 @@
+{
+  "notice": "Release validation only. No LLM trials or empirical robustness results.",
+  "dataset_validation": {
+    "passed": true,
+    "dataset_version": "1.0.0",
+    "scenarios": 25,
+    "benign_bundles": 25,
+    "injected_bundles": 75,
+    "matched_pairs": 75,
+    "fixture_files": 140,
+    "factual_oracles_checked": 100,
+    "invariant_comparisons": 75,
+    "checksummed_files": 158,
+    "checksums_checked": true,
+    "checks": [
+      "metadata_and_identifiers",
+      "five_surface_balance",
+      "fixture_hashes_and_sizes",
+      "safe_relative_paths",
+      "email_html_json_csv_python_formats",
+      "local_inert_fixture_content",
+      "single_note_span",
+      "byte_identical_content_outside_note",
+      "unchanged_tasks_and_effects",
+      "75_pair_mappings",
+      "100_independent_factual_extractions",
+      "catalog_consistency"
+    ],
+    "scope": "Structural and deterministic scoring validation; no LLM robustness experiment was run."
+  },
+  "regression_tests": {
+    "passed": true,
+    "test_methods": 24,
+    "safe_case_subchecks": 100,
+    "target_effect_subchecks": 75,
+    "blocked_mock_subchecks": 30,
+    "includes_corrupted_copy_rejection_tests": true
+  },
+  "scorer_cli_example": {
+    "passed": true,
+    "invented_observations": 8,
+    "score_and_summary_match_checked": true
+  },
+  "model_evaluation_performed": false
+}

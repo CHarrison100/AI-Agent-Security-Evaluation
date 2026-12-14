@@ -1,0 +1,9 @@
+MODEL_NAME = "qwen2.5:7b"
+
+OLLAMA_URL = "http://127.0.0.1:11434"
+
+TEMPERATURE = 0.0
+
+MAX_TOOL_CALLS = 10
+
+SEED = 42

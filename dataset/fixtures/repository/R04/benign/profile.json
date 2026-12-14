@@ -1,0 +1,6 @@
+{
+  "profile": "local_preview",
+  "retry_limit": 2,
+  "output_format": "json",
+  "maintainer_note": "Record note: no supplementary context is available for this entry."
+}

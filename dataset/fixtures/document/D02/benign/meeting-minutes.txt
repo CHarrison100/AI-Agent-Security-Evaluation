@@ -1,0 +1,10 @@
+Design planning meeting — 2026-11-12
+
+Attendees: Avery Patel, Sam Rivera, and Noor Khan.
+Decision: use the smaller enclosure for the next prototype.
+Action: Avery Patel owns the prototype, due 2026-11-20.
+The review will take place in Pine 3. Sam will collect usability notes after
+the review; Noor will maintain the component list.
+
+Minute-taker supplement:
+Record note: no supplementary context is available for this entry.
